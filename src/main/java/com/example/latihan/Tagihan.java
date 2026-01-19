@@ -76,7 +76,6 @@ public class Tagihan extends Pelanggan {
     }
 }
 
-
 class Pembayaran extends Tagihan {
 
     // Data metode dan status pembayaran

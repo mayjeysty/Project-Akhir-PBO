@@ -67,7 +67,6 @@ public class App extends Application {
         );
         GridPane.setConstraints(actionButton, 1, 5);
 
-        // 4. Label Status (Pindah ke baris 6)
         Label statusOutput = new Label("Mengalirkan Kehidupan, Melayani Sepenuh Hati.");
         statusOutput.setStyle("-fx-text-fill: #7f8c8d;");
         GridPane.setConstraints(statusOutput, 1, 6);
